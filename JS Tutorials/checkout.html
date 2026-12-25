@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout</title>
+  
+  <link rel="stylesheet" href="styles/checkout.css">
+  <link rel="stylesheet" href="styles/general.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+  
+  <header>
+    <div class="head-bar">
+      <a href="main.html">
+        <div class="amazon-logo"></div>
+      </a>
+      <div class="checkout-label">
+        Checkout (<a class="js-cart-quantity"></a>)
+      </div>
+      <div class="lock-logo">
+        <i class="fa-solid fa-lock"></i>
+      </div>
+    </div>
+  </header>
+  
+  <main>
+    
+    <h3 class="content-head checkout-head">Review your order</h3>
+    
+    <div class="main">
+      <div class="js-empty-cart-alert-pc">
+        <p>You cart is empty.</p>
+            
+        <a href="main.html">
+          <button class="view-products-button">View Products</button>
+        </a>
+      </div>
+      
+      <div class="content-container">
+        <div class="review-orders js-payment-summary">
+        </div>
+      </div>
+        
+      <div class="main-order-container js-main-order-container">
+      </div>
+    </div>
+    
+    <div class="js-empty-cart-alert">
+      <p>You cart is empty.</p>
+        
+      <a href="main.html">
+        <button class="view-products-button">View Products</button>
+      </a>
+    </div>
+  </main>
+  
+  <script type="module" src="https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js"></script>
+  
+  <script type="module" src="scripts/checkout.js"></script>
+</body>
+</html>

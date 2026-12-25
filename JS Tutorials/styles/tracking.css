@@ -1,0 +1,61 @@
+main {
+  padding: 0px 20px 10px 20px;
+}
+
+.view-anchor {
+  display: block;
+  margin-top: 20px;
+  color: #044FFF;
+}
+
+.product-image {
+  object-fit: contain;
+  max-width: 110px;
+  max-height: 110px;
+}
+
+.product-image img {
+  width: 100%;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 25px;
+  border: 1px solid black;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.green-bar {
+  height: 100%;
+  background-color: rgb(6, 125, 98);
+  border-radius: 40px;
+}
+
+.progress-labels-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.current-status {
+  color: rgb(6, 125, 98);;
+}
+
+@media (min-width: 651px) and (max-width: 1200px) {
+  main {
+    font-size: 1.2rem;
+    padding: 0px 65px 20px 65px;
+  }
+  
+  .product-image {
+    max-width: 150px;
+    max-height: 150px;
+  }
+  
+  .progress-bar {
+    height: 35px;
+  }
+}

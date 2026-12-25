@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracking</title>
+  
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/general.css">
+  <link rel="stylesheet" href="styles/tracking.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+  
+  <header>
+    <nav class="navbar">
+      <section class="left-section">
+        <a href="main.html">
+          <div class="amazon-logo"></div>
+        </a>
+      </section>
+      
+      <section class="middle-section">
+        <input type="text" class="search-bar js-search-bar" placeholder="Search">
+        <div class="search-icon js-search-button">
+          <a href="main.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+      </section>
+      
+      <section class="right-section">
+        <a href="orders.html">
+          <div class="returns-orders">
+            <div class="return">Returns</div>
+            <div>& Orders</div>
+          </div>
+        </a>
+      </section>
+      
+      <section class="extreme-right-section">
+        <a href="checkout.html">
+          <div class="cart">
+            <div class="cart-label">
+              <div class="cart-img"></div>
+              <span class="js-cart-quantity">0</span>
+            </div>
+            <div class="cart-text">Cart</div>
+          </div>
+        </a>
+      </section>
+      
+      <section class="mobile-right-section">
+        <div class="js-menu">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </section>
+    </nav>
+    <div class="mobile-menubar js-mobile-menubar">
+      <div>
+        <a href="orders.html">
+          Returns & Orders
+        </a>
+      </div>
+      
+      <div>
+        <a href="checkout.html">
+          Cart (<span class="js-mobile-cart-quantity cart-quantity"></span>)
+        </a>
+      </div>
+    </div>
+  </header>
+  
+  <main>
+    
+    <a href="orders.html" class="view-anchor">View all orders</a>
+    <div class="js-tracking-page-container"></div>
+    
+  </main>
+  
+  <script src="scripts/tracking.js" type="module"></script>
+  </body>
+</html>

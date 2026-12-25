@@ -1,0 +1,9 @@
+* {
+  box-sizing: border-box;
+  font-family: Roboto, Arial;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}

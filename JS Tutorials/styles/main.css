@@ -1,0 +1,140 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 30px 30px;
+  gap: 5px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  height: auto;
+  border-bottom: 1.3px solid #DCDCDC;
+}
+
+.product:not(:nth-child(4n)) {
+  border-right: 1.3px solid #DCDCDC;
+}
+
+.product > a {
+  margin-bottom: 10px;
+}
+
+.product-intro img {
+  width: 80%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.product-intro p{
+  font-size: 1.2em;
+  text-align: start;
+  height: auto;
+  min-height: 2.5em;
+}
+
+.product-ratings {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  
+  margin-top: 5px;
+}
+
+.product-ratings img {
+  width: 60%;
+}
+
+.product-ratings span {
+  font-size: 1.2em;
+  color: #028DC5;
+  font-weight: 400;
+}
+
+.cost {
+  margin-top: 15px;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.product-quantity select {
+  background-color: #EDEDED;
+  border-radius: 5px;
+  border: none;
+  margin-top: 10px;
+  padding: 5px;
+  font-size: 0.9rem;
+  box-shadow: 0px 0px 3px #7F7F7F;
+  margin-bottom: 15px;
+}
+
+.add-cart-button {
+  background-color: #FFD500;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 15px;
+  min-height: 35px;
+  height: 5vh;
+  max-height: 45px;
+  margin-bottom: 5px;
+  margin-top: auto;
+  
+  box-shadow: 0px 0px 12px #E5E5E5;
+}
+
+.add-cart-button:active {
+  background-color: #EFC801;
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+    padding: 20px;
+  }
+  
+  .product {
+    border-bottom: 1.3px solid #DCDCDC;
+    border-right: none;
+  }
+  
+  .product:not(:nth-child(4n)) {
+    border-right: none;
+  }
+  
+  .product-intro {
+    text-align: center;
+  }
+  
+  .product-intro img {
+    width: 55%;
+    height: auto;
+  }
+  
+  .product-ratings img {
+    width: 35%;
+  }
+}
+
+@media (max-width: 1199px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1400px) {
+  .add-cart-button {
+    font-size: 1.3rem;
+  }
+}
