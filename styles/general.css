@@ -7,3 +7,9 @@ body{
   margin: 0;
   padding: 0;
 }
+
+@media (min-width: 1400px) and (max-width: 2200px) {
+  body {
+    font-size: 1.5em;
+  }
+}
