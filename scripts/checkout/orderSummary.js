@@ -28,7 +28,7 @@ export function renderOrderSummary() {
           
         <div class="order-specifications">
           <div class="order-image">
-          <img src="../../${matchingProduct.image}">
+          <img src="${matchingProduct.image}">
         </div>
             
         <div class="order-name">
@@ -40,6 +40,7 @@ export function renderOrderSummary() {
           ">${matchingProduct.getPrice()}</span>
           <div class="quantity-and-buttons">
             <span class="quantity">Quantity: 
+            </span>
             <span class="quantity-number js-quantity-${matchingProduct.id}">
               ${cartItem.quantity}
             </span>
@@ -103,7 +104,6 @@ export function renderOrderSummary() {
       removeFromCart(productId);
       
       renderOrderSummary();
-      updateCartQuantity();
       renderPaymentSummary();
       renderCheckoutHeader();
     });
