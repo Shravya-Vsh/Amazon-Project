@@ -47,13 +47,13 @@ function getProductHTML(order) {
 function handleSearch() {
   document.querySelector('.js-search-button').addEventListener('click', () => {
     const value = document.querySelector('.js-search-bar').value;
-    window.location.href = `main.html?search=${value}`;
+    window.location.href = `index.html?search=${value}`;
   });
     
   document.querySelector('.js-search-bar').addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.keyCode === 13) {
       const value = document.querySelector('.js-search-bar').value;
-      window.location.href = `main.html?search=${value}`;
+      window.location.href = `index.html?search=${value}`;
     }
   });
 }
