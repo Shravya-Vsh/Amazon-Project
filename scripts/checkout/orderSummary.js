@@ -28,7 +28,7 @@ export function renderOrderSummary() {
           
         <div class="order-specifications">
           <div class="order-image">
-          <img src="../${matchingProduct.image}">
+          <img src="../../${matchingProduct.image}">
         </div>
             
         <div class="order-name">
